@@ -23,21 +23,29 @@
         <Grid.ColumnDefinitions >
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="*"/>
+
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
-   
-    <TextBlock x:Name="BlockGodzina" Grid.Row="0" Grid.Column="0" Foreground="#FF882988" FontFamily="Freestyle Script" FontSize="72" Text="00:00:00"/>
-    <TextBlock x:Name="DateBlock" Grid.Row="1" Grid.Column="0" Foreground="#FF7F4646" FontFamily="Lucida Handwriting" FontSize="16" Text="" />
+
+        <TextBlock x:Name="BlockGodzina" Grid.Row="0" Grid.Column="0" Foreground="#FF882988" FontFamily="Freestyle Script" FontSize="72" Text="00:00:00"/>
+        <TextBlock x:Name="DateBlock" Grid.Row="1" Grid.Column="0" Foreground="#FF7F4646" FontFamily="Lucida Handwriting" FontSize="16" Text="poniedziałek" />
         <TextBlock x:Name="NumerTygodniaBlock" Grid.Row="2" Grid.Column="0" Foreground="Crimson" Text="Blank"/>
-    <TextBlock x:Name="BlockGodzinaTokio" Grid.Row="3" Grid.Column="0"  TextAlignment="center" VerticalAlignment="Top" Foreground="#FF882988" FontFamily="Freestyle Script" FontSize="72" Text="00:00:00"/>
+        <TextBlock x:Name="BlockGodzinaTokio" Grid.Column="2" Grid.Row="0"  TextAlignment="center" VerticalAlignment="Center" Foreground="#FF882988" FontFamily="Freestyle Script" FontSize="72" Text="00:00:00" />
+
+        <Button x:Name="PogodaWarszawa" Grid.Column="0" Grid.Row="3" Content="Pogoda Warszawa" Click="Pogoda_Click" Margin="10,10,0,0"/>
+        <Button x:Name="PogodaKrakow" Grid.Column="1" Grid.Row="3" Content="Pogoda Kraków" Click="Pogoda_Click" Margin="10,10,0,0"/>
+        <TextBlock x:Name="StatusPobieraniaText" Grid.Column="0" Grid.Row="4" Grid.ColumnSpan="3" Margin="10,0,10,10" Text=""/>
+        <TextBlock x:Name="PogodaText" Grid.Column="0" Grid.Row="5" Grid.ColumnSpan="3" TextWrapping="Wrap" Margin="10,10,10,10" Text=""/>
+        <!-- <TextBlock x:Name="IlośćPobran" Grid.Column="2" Grid.Row="3" Margin="10,10,10,10" Text="" /> -->
+
 
     </Grid>
 </Window>

@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Net.Http;
 using System.Reflection;
 using System.Text;
+using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -66,5 +67,6 @@ namespace pogodaAPf
             StatusPobieraniaText.Text = $"Pobrano o {DateTime.Now:HH:mm:ss} w {sekundy} ms";
             clickedButton.IsEnabled = true; // włacza przycisk
         }
+
     }
 }

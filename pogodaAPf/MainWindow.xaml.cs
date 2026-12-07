@@ -19,8 +19,8 @@ namespace pogodaAPf
     public partial class MainWindow : Window
     {
         private readonly HttpClient _httpClient = new();
-        private readonly string WarszawaUrl = "https://api.open-meteo.com/v1/forecast?latitude=52.2298&longitude=21.0118&current=temperature_2m,relative_humidity_2m";
-        private readonly string KrakowUrl = "https://api.open-meteo.com/v1/forecast?latitude=50.0614&longitude=19.9366&current=temperature_2m,relative_humidity_2m";
+        private readonly string WarszawaUrl = "https://api.open-meteo.com/v1/forecast?latitude=52.2298&longitude=21.0118&current=temperature_2m,wind_speed_10m,weather_code";
+        private readonly string KrakowUrl = "https://api.open-meteo.com/v1/forecast?latitude=50.0614&longitude=19.9366&current=temperature_2m,wind_speed_10m,weather_code";
         public MainWindow()
         {
             InitializeComponent();
